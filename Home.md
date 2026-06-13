@@ -4,7 +4,7 @@ Welcome to the amplicon_primer_db wiki!
 
 |Application|16S|18S|ITS|
 |:-:|:-:|:-:|:-:|
-|Soil|[16S](pages/16S.md)|18S|ITS|
+|Soil|[16S](pages/soil/16S.md)|18S|ITS|
 |Freshwater|16S|18S|ITS|
 |Marine|16S|18S|ITS|
 |Plants|16S|18S|ITS|
