@@ -5,7 +5,7 @@
 |V1|0|
 |V2|0|
 |V3|0|
-|V4|[2](#V4)|
+|V4|[3](#V4)|
 |V5|0|
 |V6|0|
 |V7|0|
@@ -25,6 +25,7 @@
 |:-:|:-:|:-:|:-:|:-:|
 |Comparability|The Earth Microbiome Project|[10.1038](https://doi.org/10.1038/nature24621)|515F-806R|Meta-analysis, in situ|
 |Comparability|Database availability (Specificity/Sensitivity)|[10.1128](https://doi.org/10.1128/spectrum.00563-23)|515F-806R|In-silico|
+|Specific|Improving SAR11 Alphaproteobacteria detection|[10.3354](https://doi.org/10.3354/ame)|515F-806R*|In-situ, modified primers|
 
 # V5
 
