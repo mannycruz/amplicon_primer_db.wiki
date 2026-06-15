@@ -4,11 +4,11 @@ Welcome to the amplicon_primer_db wiki!
 
 |Application|16S|18S|ITS|
 |:-:|:-:|:-:|:-:|
-|Soil|[16S](16S Primer Applications#Soil)|18S|ITS|
-|Freshwater|[16S](16S Primer Applications#Freshwater)|18S|ITS|
-|Marine|[16S](16S Primer Applications#Marine)|18S|ITS|
-|Plants|[16S](16S Primer Applications#Plants)|18S|ITS|
-|Gut|[16S](16S Primer Applications#Gut)|18S|ITS|
-|Skin|[16S](16S Primer Applications#Skin)|18S|ITS|
-|Oral|[16S](16S Primer Applications#Oral)|18S|ITS|
-|Pathogenic|[16S](16S Primer Applications#Pathogeneic)|18S|ITS|
+|Soil|[16S](<16S Primer Applications#Soil>)|18S|ITS|
+|Freshwater|[16S](<16S Primer Applications#Freshwater>)|18S|ITS|
+|Marine|[16S](<16S Primer Applications#Marine>)|18S|ITS|
+|Plants|[16S](<16S Primer Applications#Plants>)|18S|ITS|
+|Gut|[16S](<16S Primer Applications#Gut>)|18S|ITS|
+|Skin|[16S](<16S Primer Applications#Skin>)|18S|ITS|
+|Oral|[16S](<16S Primer Applications#Oral>)|18S|ITS|
+|Pathogenic|[16S](<16S Primer Applications#Pathogeneic>)|18S|ITS|
