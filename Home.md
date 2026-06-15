@@ -11,4 +11,4 @@ Welcome to the amplicon_primer_db wiki!
 |Gut|[16S](<16S Primer Applications#Gut>)|18S|ITS|
 |Skin|[16S](<16S Primer Applications#Skin>)|18S|ITS|
 |Oral|[16S](<16S Primer Applications#Oral>)|18S|ITS|
-|Pathogenic|[16S](<16S Primer Applications#Pathogeneic>)|18S|ITS|
+|Specific|[16S](<16S Primer Applications#Specific>)|18S|ITS|
