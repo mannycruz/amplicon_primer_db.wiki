@@ -1,4 +1,16 @@
-# Number of studies overall
+# Overall metrics
+
+|Variable region|Number of references|
+|:-:|:-:|
+|V1|0|
+|V2|0|
+|V3|0|
+|V4|[2](#V4)|
+|V5|0|
+|V6|0|
+|V7|0|
+|V8|0|
+|V9|0|
 
 # V1
 
