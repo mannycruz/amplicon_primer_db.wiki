@@ -4,19 +4,19 @@ I think maybe the number should represent how many studies have used those prime
 
 |Use|V4|
 |:-:|:-:|
-|Comparability|1 (The EMP)| 
+|Comparability|[Tier 1](Soil#V4)| 
 
 # Freshwater
 
 |Use|V4|
 |:-:|:-:|
-|Comparability|1 (The EMP)| 
+|Comparability|[Tier 1](Freshwater#V4)| 
 
 # Marine
 
 |Use|V4|
 |:-:|:-:|
-|Comparability|1 (The EMP)| 
+|Comparability|[Tier 1](Marine#V4)| 
 
 # Plants
 
