@@ -22,7 +22,7 @@ I think maybe the number should represent how many studies have used those prime
 
 |Use|V5-V6|
 |:-:|:-:|
-|Comparability|[Tier 2](Plant#V5-V6)|
+|Comparability|[Tier 2](Plants#V5-V6)|
 
 # Gut
 
