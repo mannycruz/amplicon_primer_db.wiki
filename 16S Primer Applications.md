@@ -34,13 +34,13 @@ I think maybe the number should represent how many studies have used those prime
 # Skin
 
 |Use|V5-V6|
-|:-:|:-:|:-:|
+|:-:|:-:|
 |Comparability|[Tier 2](Skin#V5-V6)|
 
 # Oral
 
 |Use|V4|
-|:-:|:-:|:-:|
+|:-:|:-:|
 |Comparability|[Tier 2](Oral#V4)|
 
 # Specific
