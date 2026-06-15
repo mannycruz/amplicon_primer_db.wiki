@@ -20,11 +20,28 @@ I think maybe the number should represent how many studies have used those prime
 
 # Plants
 
+|Use|V5-V6|
+|:-:|:-:|
+|Comparability|[Tier 2](Plant#V5-V6)|
+
 # Gut
+
+|Use|V3|V4|
+|:-:|:-:|:-:|
+|Comparability||[Tier 2](Gut#V3)|
+|Comparability|[Tier 2](Gut#V4)||
 
 # Skin
 
+|Use|V5-V6|
+|:-:|:-:|:-:|
+|Comparability|[Tier 2](Skin#V5-V6)|
+
 # Oral
+
+|Use|V4|
+|:-:|:-:|:-:|
+|Comparability|[Tier 2](Oral#V4)|
 
 # Specific
 |Taxonomic level|Name|V2|V4|V6|
