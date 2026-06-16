@@ -19,6 +19,11 @@
 
 # V3
 
+# V3-V4
+
+|Metric|Description|Reference|Primers|Note|Sequencing Info|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|Comparability|Coverage of SILVA SSURef 108|[10.1093](https://doi.org/10.1093/nar/gks808)(2013)|341F-785R|In-silico and in-situ validation|Roche 454|
 
 # V4
 
