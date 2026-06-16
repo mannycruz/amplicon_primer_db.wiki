@@ -30,7 +30,7 @@
 
 # V4-V5
 |Metric|Description|Reference|Primers|Note|Sequencing Info|
-|:-:|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|:-:|:-:|
 |Accuracy|Improving accuracy of mock community abundance estimates|[10.1111](https://doi.org/10.1111/1462-2920.13023)|515F-926R*|In-situ, modified primers|MiSeq 2x300bp|
 
 # V5
