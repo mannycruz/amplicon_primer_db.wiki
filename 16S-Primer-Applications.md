@@ -14,9 +14,10 @@ I think maybe the number should represent how many studies have used those prime
 
 # Marine
 
-|Use|V4|
-|:-:|:-:|
-|Comparability|[Tier 1](Marine#V4)| 
+|Use|V4|V4-V5|
+|:-:|:-:|:-:|
+|Comparability|[Tier 1](Marine#V4)||
+|Accuracy||[Tier 1](Marine#V4-V5)|
 
 # Plants
 
