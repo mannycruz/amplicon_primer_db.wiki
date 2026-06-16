@@ -29,9 +29,9 @@
 |Specific|Improving SAR11 Alphaproteobacteria detection|[10.3354](https://doi.org/10.3354/ame01753)|515F-806R*|In-situ, modified primers|
 
 # V4-V5
-|Metric|Description|Reference|Primers|Note|
+|Metric|Description|Reference|Primers|Note|Sequencing Info|
 |:-:|:-:|:-:|:-:|:-:|
-|Accuracy|Improving accuracy of mock community abundance estimates|[10.1111](https://doi.org/10.1111/1462-2920.13023)|515F-926R*|In-situ, modified primers|
+|Accuracy|Improving accuracy of mock community abundance estimates|[10.1111](https://doi.org/10.1111/1462-2920.13023)|515F-926R*|In-situ, modified primers|MiSeq 2x300bp|
 
 # V5
 
