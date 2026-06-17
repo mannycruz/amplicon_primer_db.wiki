@@ -16,6 +16,7 @@
 |:-:|:-:|:-:|:-:|
 |Comparability|[Tier 1](Marine#V3-V4)|[Tier 1](Marine#V4)||
 |Accuracy|||[Tier 1](Marine#V4-V5)|
+|Sensitivity||[Tier 1](Marine#V4)||
 
 # Plants
 
