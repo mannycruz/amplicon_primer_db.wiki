@@ -38,9 +38,9 @@
 
 # Oral
 
-|Metric|V4|
-|:-:|:-:|
-|Comparability|[Tier 2](Oral#V4)|
+|Metric|V3-V5|V4|
+|:-:|:-:|:-:|
+|Comparability|[Tier 1](Oral#V3-V5)|[Tier 2](Oral#V4)|
 
 # Vaginal
 
