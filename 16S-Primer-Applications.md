@@ -32,9 +32,9 @@
 
 # Skin
 
-|Metric|V5-V6|
-|:-:|:-:|
-|Comparability|[Tier 2](Skin#V5-V6)|
+|Metric|V3-V5|V5-V6|
+|:-:|:-:|:-:|
+|Comparability|[Tier 1](Skin#V3-V5)|[Tier 2](Skin#V5-V6)|
 
 # Oral
 

@@ -5,6 +5,7 @@
 |V1|0|
 |V2|0|
 |V3|0|
+|V3-V5|[1](#V3-V5)|
 |V4|0|
 |V5|0|
 |V6|0|
@@ -18,6 +19,12 @@
 # V2
 
 # V3
+
+# V3-V5
+
+|Metric|Description|Reference|Primers|Note|Sequencing Info|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|Comparability|Healthy human microbiome|[10.1038](https://doi.org/10.1038/nature11234)|357F-926R|Meta-analysis, ex-vivo|Roche 454|
 
 # V4
 
