@@ -6,6 +6,7 @@
 |V1-V3|[1](#V1-V3)|
 |V2|0|
 |V3|[1](#V3)|
+|V3-V5|[1](#V3-V5)|
 |V4|[2](#VR)|
 |V5|0|
 |V6|0|
@@ -28,6 +29,12 @@
 |Metric|Description|Reference|Primers|Note|Sequencing Info|
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |Comparability|Database coverage|[10.1128](https://doi.org/10.1128/spectrum.00563-23)|341F-806R|In-silico|Simulated reads, various lengths|
+
+# V3-V5
+
+|Metric|Description|Reference|Primers|Note|Sequencing Info|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|Comparability|Healthy human microbiome|[10.1038](https://doi.org/10.1038/nature11234)|357F-926R|Meta-analysis, ex-vivo|Roche 454|
 
 # V4
 

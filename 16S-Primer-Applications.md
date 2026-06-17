@@ -26,9 +26,9 @@
 
 # Gut
 
-|Metric|V1-V3|V3|V4|
-|:-:|:-:|:-:|:-:|
-|Comparability|[Tier 1](Gut#V1-V3)|[Tier 2](Gut#V3)|[Tier 1](Gut#V4)|
+|Metric|V1-V3|V3|V3-V5|V4|
+|:-:|:-:|:-:|:-:|:-:|
+|Comparability|[Tier 1](Gut#V1-V3)|[Tier 2](Gut#V3)|[Tier 1](Gut#V3-V5)|[Tier 1](Gut#V4)|
 
 # Skin
 
