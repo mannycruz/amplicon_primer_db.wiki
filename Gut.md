@@ -3,6 +3,7 @@
 |Variable region|Number of references|
 |:-:|:-:|
 |V1|0|
+|V1-V3|[1](#V1-V3)|
 |V2|0|
 |V3|[1](#V3)|
 |V4|[2](#VR)|
@@ -13,6 +14,12 @@
 |V9|0|
 
 # V1
+
+# V1-V3
+
+|Metric|Description|Reference|Primers|Note|Sequencing Info|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|Comparability|Integrated Personal 'Omics Project (Prediabetes)|[10.1038](https://doi.org/10.1038/s41586-019-1236-x)|27F-534R|Meta-analysis, ex-vivo|MiSeq 2x300bp|
 
 # V2
 
