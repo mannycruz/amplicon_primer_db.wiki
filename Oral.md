@@ -23,7 +23,7 @@
 
 |Metric|Description|Reference|Primers|Note|
 |:-:|:-:|:-:|:-:|:-:|
-|Comparability|Database availability (Specificity/Sensitivity)|[10.1128](https://doi.org/10.1128/spectrum.00563-23)|515F-806R|In-silico|
+|Comparability|Database coverage|[10.1128](https://doi.org/10.1128/spectrum.00563-23)|515F-806R|In-silico|
 
 # V5
 
