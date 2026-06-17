@@ -29,8 +29,8 @@ I think maybe the number should represent how many studies have used those prime
 
 |Use|V3|V4|
 |:-:|:-:|:-:|
-|Comparability||[Tier 2](Gut#V3)|
-|Comparability|[Tier 2](Gut#V4)||
+|Comparability|[Tier 2](Gut#V3)||
+|Comparability||[Tier 1](Gut#V4)|
 
 # Skin
 

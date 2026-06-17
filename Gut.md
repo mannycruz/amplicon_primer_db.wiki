@@ -5,7 +5,7 @@
 |V1|0|
 |V2|0|
 |V3|[1](#V3)|
-|V4|[1](#VR)|
+|V4|[2](#VR)|
 |V5|0|
 |V6|0|
 |V7|0|
@@ -26,6 +26,7 @@
 
 |Metric|Description|Reference|Primers|Note|Sequencing Info|
 |:-:|:-:|:-:|:-:|:-:|:-:|
+|Comparability|Inflammatory Bowel Disease Multi'omics Database|[10.1038](https://doi.org/10.1038/s41586-019-1237-9)||Meta-analysis, ex-vivo|MiSeq 2x250bp|
 |Comparability|Database coverage|[10.1128](https://doi.org/10.1128/spectrum.00563-23)|515F-806R|In-silico|Simulated reads, various lengths|
 
 # V5
