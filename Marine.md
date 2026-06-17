@@ -32,7 +32,7 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |Comparability|The Earth Microbiome Project|[10.1038](https://doi.org/10.1038/nature24621)|515F-806R|Meta-analysis, ex-vivo||
 |Comparability|Database coverage|[10.1128](https://doi.org/10.1128/spectrum.00563-23)|515F-806R|In-silico|Simulated reads, various lengths|
-|Sensitivity|Improving SAR11 Alphaproteobacteria detection|[10.3354](https://doi.org/10.3354/ame01753)|515F-806R*|Ex-vivo, modified primers|MiSeq 2x250bp|
+|Sensitivity|Improving SAR11 Alphaproteobacteria detection|[10.3354](https://www.int-res.com/articles/ame_oa/a075p129.pdf)|515F-806R*|Ex-vivo, modified primers|MiSeq 2x250bp|
 
 # V4-V5
 |Metric|Description|Reference|Primers|Note|Sequencing Info|
