@@ -18,15 +18,15 @@
 
 # V3
 
-|Metric|Description|Reference|Primers|Note|
-|:-:|:-:|:-:|:-:|:-:|
-|Comparability|Database coverage|[10.1128](https://doi.org/10.1128/spectrum.00563-23)|341F-806R|In-silico|
+|Metric|Description|Reference|Primers|Note|Sequencing Info|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|Comparability|Database coverage|[10.1128](https://doi.org/10.1128/spectrum.00563-23)|341F-806R|In-silico|Simulated reads, various lengths|
 
 # V4
 
-|Metric|Description|Reference|Primers|Note|
-|:-:|:-:|:-:|:-:|:-:|
-|Comparability|Database coverage|[10.1128](https://doi.org/10.1128/spectrum.00563-23)|515F-806R|In-silico|
+|Metric|Description|Reference|Primers|Note|Sequencing Info|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|Comparability|Database coverage|[10.1128](https://doi.org/10.1128/spectrum.00563-23)|515F-806R|In-silico|Simulated reads, various lengths|
 
 # V5
 

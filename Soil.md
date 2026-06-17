@@ -20,10 +20,10 @@
 
 # V4
 
-|Metric|Description|Reference|Primers|Note|
-|:-:|:-:|:-:|:-:|:-:|
+|Metric|Description|Reference|Primers|Note|Sequencing Info|
+|:-:|:-:|:-:|:-:|:-:|:-:|
 |Comparability|The Earth Microbiome Project|[10.1038](https://doi.org/10.1038/nature24621)|515F-806R|Meta-analysis, in situ|
-|Comparability|Database coverage|[10.1128](https://doi.org/10.1128/spectrum.00563-23)|515F-806R|In-silico|
+|Comparability|Database coverage|[10.1128](https://doi.org/10.1128/spectrum.00563-23)|515F-806R|In-silico|Simulated reads, various lengths|
 
 # V5
 
