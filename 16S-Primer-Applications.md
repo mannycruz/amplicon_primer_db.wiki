@@ -44,9 +44,9 @@
 
 # Vaginal
 
-|Metric|V1-V3|
-|:-:|:-:|
-|Comparability|[Tier 1](Vaginal#V1-V3)|
+|Metric|V1-V3|V3-V5|
+|:-:|:-:|:-:|
+|Comparability|[Tier 1](Vaginal#V1-V3)|[Tier 1](Vaginal#V3-V5)|
 
 # Specific
 |Taxonomic level|Name|V2|V4|V6|
