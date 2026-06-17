@@ -46,8 +46,8 @@ I think maybe the number should represent how many studies have used those prime
 
 # Vaginal
 
-|Use|V3-V4|
-|Comparability|[Tier 1](Vaginal#V3-V4)|
+|Use|V1-V3|
+|Comparability|[Tier 1](Vaginal#V1-V3)|
 
 # Specific
 |Taxonomic level|Name|V2|V4|V6|
