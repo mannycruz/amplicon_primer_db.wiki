@@ -47,6 +47,7 @@ I think maybe the number should represent how many studies have used those prime
 # Vaginal
 
 |Use|V1-V3|
+|:-:|:-:|
 |Comparability|[Tier 1](Vaginal#V1-V3)|
 
 # Specific
