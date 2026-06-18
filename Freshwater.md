@@ -1,17 +1,17 @@
 # Overall metrics
 
-|Variable region|Number of references|
-|:-:|:-:|
-|V1|0|
-|V2|0|
-|V3|[1](#V3)|
-|V3-V4|[1](#V3-V4)|
-|V4|[2](#V4)|
-|V5|0|
-|V6|0|
-|V7|0|
-|V8|0|
-|V9|0|
+|Variable region|Number of Tier 1 References|Number of Other References|
+|:-:|:-:|:-:
+|V1|0|0|
+|V2|0|0|
+|V3|0|[1](#V3)|
+|V3-V4|[1](#V3-V4)|0|
+|V4|[1](#V4)|[1](#V4)|
+|V5|0|0|
+|V6|0|0|
+|V7|0|0|
+|V8|0|0|
+|V9|0|0|
 
 # Overall metrics 2 (see if i like this format better?)
 
