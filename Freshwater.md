@@ -45,7 +45,7 @@
 |Metric|Description|Reference|Primers|Note|Sequencing Info|Tier|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |Comparability|Diversity in alpine small water bodies|[10.1016](https://doi.org/10.1016/j.scitotenv.2024.176495)|341F-805R*|Ex-vivo, modified primers|MiSeq 2x300bp|Tier 1|
-|Sensitivity, specificity|Microbial diversity in freshwater lakes|[10.1093](https://doi.org/10.1093/femsec/fiag009)|338F-806R|Ex-vivo|MiSeq 2x250bp|Tier 1|
+|Sensitivity, Specificity|Microbial diversity in freshwater lakes|[10.1093](https://doi.org/10.1093/femsec/fiag009)|338F-806R|Ex-vivo|MiSeq 2x250bp|Tier 1|
 
 ## V4
 
