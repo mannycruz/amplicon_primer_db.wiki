@@ -78,3 +78,31 @@
 |Metric|Description|Reference|Primers|Note|Sequencing Info|Tier|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |Sensitivity|Microbial diversity in freshwater lakes|[10.1093](https://doi.org/10.1093/femsec/fiag009)|EK-NSF573-Ek-NSR951|Ex-vivo|MiSeq 2x250bp|Tier 1|
+
+
+
+---
+
+
+# ITS
+
+## Overall metrics
+
+|Variable region|Number of Tier 1 References|Number of Other References|
+|:-:|:-:|:-:|
+|ITS1|0|0|
+|ITS2|[1](ITS2)||
+
+## Overall metric 3 (maybe just do this instead? easier to read)
+|Metric|ITS1|ITS2|
+|:-:|:-:|:-:|
+|Sensitivity||[Tier 1](ITS2)|
+|Specificity||[Tier 1](ITS2)|
+
+## ITS1
+
+## ITS2
+
+|Metric|Description|Reference|Primers|Note|Sequencing Info|Tier|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|Sensitivity, Specificity|Microbial diversity in freshwater lakes|[10.1093](https://doi.org/10.1093/femsec/fiag009)|ITS3-F-ITS4-R|Ex-vivo|MiSeq 2x250bp|Tier 1|

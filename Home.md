@@ -5,7 +5,7 @@ Welcome to the amplicon_primer_db wiki!
 |Application|16S|18S|ITS|
 |:-:|:-:|:-:|:-:|
 |Soil|[16S](<16S Primer Applications#Soil>)|18S|ITS|
-|Freshwater|[16S](<16S Primer Applications#Freshwater>)|[18S](<18S Primer Applications#Freshwater>)|ITS|
+|Freshwater|[16S](<16S Primer Applications#Freshwater>)|[18S](<18S Primer Applications#Freshwater>)|[ITS]<ITS Primer Applications#Freshwater|
 |Marine|[16S](<16S Primer Applications#Marine>)|18S|ITS|
 |Plants|[16S](<16S Primer Applications#Plants>)|18S|ITS|
 |Gut|[16S](<16S Primer Applications#Gut>)|18S|ITS|
