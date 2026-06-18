@@ -21,6 +21,12 @@
 |[Microbiome profiling across habitats](https://doi.org/10.1128/spectrum.00563-23)|In-silico|Simulated reads, various lengths|||Database coverage|||
 |[The Earth Microbiome Project](https://doi.org/10.1128/spectrum.00563-23)|Meta-analysis, ex-vivo||||||Compabarability|
 
+# Overall metric 3 (maybe just do this instead? easier to read)
+|Metric|V3|V3-V4|V4|
+|:-:|:-:|:-:|:-:|
+|Comparability|[Tier 2](Freshwater#V3)|[Tier 1](Freshwater#V3-V4)|[Tier 1](Freshwater#V4)|
+|Specificity|||[Tier 1](Freshwater#V4)| 
+
 # V1
 
 # V2
