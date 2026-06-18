@@ -13,7 +13,7 @@ All references included:
 |Multi-omic Microbiome Profiles in the Female Reproductive Tract in Early Pregnancy|[10.1097](https://doi.org/10.1097/IM9.0000000000000007)|1|Meta-analysis, ex-vivo|
 |Structure, function and diversity of the healthy human microbiome|[10.1038](https://doi.org/10.1038/nature11234)|1|Meta-analysis, ex-vivo|
 |Evaluation of different 16S rRNA gene V regions for exploring bacterial diversity in a eutrophic freshwater lake|[10.1016](https://doi.org/10.1016/j.scitotenv.2017.09.228)|1.5|In-silico, ex-vivo validation|
-
+|From small water bodies to lakes: Exploring the diversity of freshwater bacteria in an Alpine Biosphere Reserve|[10.1016](https://doi.org/10.1016/j.scitotenv.2024.176495)|1|Ex-vivo|
 
 
 
