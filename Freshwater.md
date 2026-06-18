@@ -64,17 +64,24 @@
 
 ## V9
 
-# 18S
-
-# V3-V4
-
 
 ---
 
 
 # 18S
 
-# V4-1
+## Overall metrics
+
+|Variable region|Number of Tier 1 References|Number of Other References|
+|:-:|:-:|:-:|
+|V4-1|[1](V4-1)|0|
+
+## Overall metric 3 (maybe just do this instead? easier to read)
+|Metric|V4-1|
+|:-:|:-:|
+|Sensitivity|[Tier 1](V4-1)|
+
+## V4-1
 
 |Metric|Description|Reference|Primers|Note|Sequencing Info|Tier|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
