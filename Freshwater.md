@@ -18,7 +18,7 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |[Bacterial diversity in eutrophic freshwater lake](https://www.sciencedirect.com/science/article/pii/S0048969717325792). In-silico and empirical validation. Ion Torrent|Genus-level sensitivity|Genus-level sensitivity||SILVA SSURef 123 Coverage|Coverage of bacteria domain|Coverage of bacteria domain|
 |[Microbiome profiling across habitats](https://doi.org/10.1128/spectrum.00563-23)|||Database coverage|||
-|[The Earth Microbiome Project]|||||Compabarability||
+|[The Earth Microbiome Project](https://doi.org/10.1128/spectrum.00563-23)|||||Compabarability||
 
 # V1
 
