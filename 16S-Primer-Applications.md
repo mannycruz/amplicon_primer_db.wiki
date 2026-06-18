@@ -10,7 +10,7 @@
 |:-:|:-:|:-:|:-:|
 |Comparability|[Tier 2](Freshwater#V3)|[Tier 1](Freshwater#V3-V4)|[Tier 1](Freshwater#V4)|
 |Specificity|||[Tier 1](Freshwater#V4)| 
-|Sensitivity||[Tier 1](Freshwater#V3-V4)||
+|Sensitivity||[Tier 1](Freshwater#16S#V3-V4)||
 
 # Marine
 
