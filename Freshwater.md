@@ -33,22 +33,22 @@
 
 # V3
 
-|Metric|Description|Reference|Primers|Note|Sequencing Info|
-|:-:|:-:|:-:|:-:|:-:|:-:|
-|Comparability|Database coverage|[10.1128](https://doi.org/10.1128/spectrum.00563-23)|341F-806R|In-silico|Simulated reads, various lengths|
+|Metric|Description|Reference|Primers|Note|Sequencing Info|Tier|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|Comparability|Database coverage|[10.1128](https://doi.org/10.1128/spectrum.00563-23)|341F-806R|In-silico|Simulated reads, various lengths|Tier 2|
 
 # V3-V4
 
 |Metric|Description|Reference|Primers|Note|Sequencing Info|
-|:-:|:-:|:-:|:-:|:-:|:-:|
-|Comparability|Diversity in alpine small water bodies|[10.1016](https://doi.org/10.1016/j.scitotenv.2024.176495)|341F-805R*|Ex-vivo, modified primers|MiSeq 2x300bp|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|Comparability|Diversity in alpine small water bodies|[10.1016](https://doi.org/10.1016/j.scitotenv.2024.176495)|341F-805R*|Ex-vivo, modified primers|MiSeq 2x300bp|Tier 1|
 
 # V4
 
 |Metric|Description|Reference|Primers|Note|Sequencing Info|
-|:-:|:-:|:-:|:-:|:-:|:-:|
-|Comparability|The Earth Microbiome Project|[10.1038](https://doi.org/10.1038/nature24621)|515F-806R|Meta-analysis, ex-vivo||
-|Specificity, Coverage|Bacterial diversity in eutrophic lake|[10.1016](https://doi.org/10.1016/j.scitotenv.2017.09.228)|520F-802R|In-silico with ex-vivo validation|Ion Torrent|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|Comparability|The Earth Microbiome Project|[10.1038](https://doi.org/10.1038/nature24621)|515F-806R|Meta-analysis, ex-vivo||Tier 1|
+|Specificity, Coverage|Bacterial diversity in eutrophic lake|[10.1016](https://doi.org/10.1016/j.scitotenv.2017.09.228)|520F-802R|In-silico with ex-vivo validation|Ion Torrent|Tier 1.5|
 
 # V5
 
