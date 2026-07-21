@@ -199,7 +199,7 @@ def create_pages(ref_df, outdir):
 				table_rows = [header_row, init_row]
 
 				for metric in metrics_alphabetical:
-					metric_refs = gene_refs[gene_refs["best_metrics"] == metric]
+					metric_refs = gene_refs[(gene_refs["best_metrics"] == metric) & (gene_refs["primer_regions"] == colname)]
 					for index, ref in metric_refs.iterrows():
 						row_values = ref[table_values.values()]
 						row_data = convert_to_table_row(row_values)
