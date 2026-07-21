@@ -22,6 +22,8 @@ def validate_references(ref_df):
 def convert_to_table_row(values):
 	md_str = ["|"]
 	for value in values:
+		if pd.isna(value):
+			value = "Not available"
 		md_str.append(str(value))
 		md_str.append("|")
 	md_str = "".join(md_str)
