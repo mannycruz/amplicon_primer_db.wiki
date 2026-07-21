@@ -1,4 +1,4 @@
-#### Jump to section: [16S](16S)
+#### Jump to section: [16S](Oral#16S)
 
 # 16S
 
@@ -6,7 +6,7 @@
 
 |Metric|V3-V5|V4-V5|
 |:-:|:-:|:-:|
-|Comparability|[1](V3-V5)|[1](V4-V5)|
+|Comparability|[1](Oral#V3-V5)|[1](Oral#V4-V5)|
 
 ## V3-V5
 

@@ -1,4 +1,4 @@
-#### Jump to section: [16S](16S)
+#### Jump to section: [16S](Gut#16S)
 
 # 16S
 
@@ -6,7 +6,7 @@
 
 |Metric|V1-V3|V3|V3-V5|V4|
 |:-:|:-:|:-:|:-:|:-:|
-|Comparability|[1](V1-V3)|[1](V3)|[1](V3-V5)|[2](V4)|
+|Comparability|[1](Gut#V1-V3)|[1](Gut#V3)|[1](Gut#V3-V5)|[2](Gut#V4)|
 
 ## V1-V3
 

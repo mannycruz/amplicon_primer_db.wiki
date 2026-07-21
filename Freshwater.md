@@ -1,4 +1,4 @@
-#### Jump to section: [16S](16S), [18S](18S), [ITS](ITS)
+#### Jump to section: [16S](Freshwater#16S), [18S](Freshwater#18S), [ITS](Freshwater#ITS)
 
 # 16S
 
@@ -6,9 +6,9 @@
 
 |Metric|V3-V4|V4|
 |:-:|:-:|:-:|
-|Comparability|[2](V3-V4)|[1](V4)|
-|Sensitivity, Specificity|[1](V3-V4)|0|
-|Specificity, Coverage|0|[1](V4)|
+|Comparability|[2](Freshwater#V3-V4)|[1](Freshwater#V4)|
+|Sensitivity, Specificity|[1](Freshwater#V3-V4)|0|
+|Specificity, Coverage|0|[1](Freshwater#V4)|
 
 ## V3-V4
 
@@ -31,7 +31,7 @@
 
 |Metric|V4-1|
 |:-:|:-:|
-|Sensitivity|[1](V4-1)|
+|Sensitivity|[1](Freshwater#V4-1)|
 
 ## V4-1
 
@@ -45,7 +45,7 @@
 
 |Metric|ITS2|
 |:-:|:-:|
-|Sensitivity, Specificity|[1](ITS2)|
+|Sensitivity, Specificity|[1](Freshwater#ITS2)|
 
 ## ITS2
 

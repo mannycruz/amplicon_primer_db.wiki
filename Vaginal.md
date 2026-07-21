@@ -1,4 +1,4 @@
-#### Jump to section: [16S](16S)
+#### Jump to section: [16S](Vaginal#16S)
 
 # 16S
 
@@ -6,7 +6,7 @@
 
 |Metric|V1-V3|V3-V5|
 |:-:|:-:|:-:|
-|Comparability|[2](V1-V3)|[1](V3-V5)|
+|Comparability|[2](Vaginal#V1-V3)|[1](Vaginal#V3-V5)|
 
 ## V1-V3
 

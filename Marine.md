@@ -1,4 +1,4 @@
-#### Jump to section: [16S](16S)
+#### Jump to section: [16S](Marine#16S)
 
 # 16S
 
@@ -6,9 +6,9 @@
 
 |Metric|V3-V4|V4|V4-V5|
 |:-:|:-:|:-:|:-:|
-|Accuracy|0|0|[1](V4-V5)|
-|Comparability|[1](V3-V4)|[1](V4)|[1](V4-V5)|
-|Sensitivity|0|[1](V4)|0|
+|Accuracy|0|0|[1](Marine#V4-V5)|
+|Comparability|[1](Marine#V3-V4)|[1](Marine#V4)|[1](Marine#V4-V5)|
+|Sensitivity|0|[1](Marine#V4)|0|
 
 ## V3-V4
 

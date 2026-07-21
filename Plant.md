@@ -1,4 +1,4 @@
-#### Jump to section: [16S](16S)
+#### Jump to section: [16S](Plant#16S)
 
 # 16S
 
@@ -6,7 +6,7 @@
 
 |Metric|V5-V6|
 |:-:|:-:|
-|Comparability|[1](V5-V6)|
+|Comparability|[1](Plant#V5-V6)|
 
 ## V5-V6
 

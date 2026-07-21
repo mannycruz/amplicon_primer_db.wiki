@@ -124,7 +124,8 @@ def create_pages(ref_df, outdir):
 
 		genes = ref_df[ref_df["application"] == application]["gene"].unique().tolist()
 
-		available_sections = [create_link(x, y) for x,y in zip(genes,genes)]
+		link_str = [(application + "#" + g) for g in genes]
+		available_sections = [create_link(x, y) for x,y in zip(genes,link_str)]
 		available_sections_str = ", ".join(available_sections)
 		md.write("#### Jump to section: " + available_sections_str + "\n\n")
 
@@ -159,7 +160,7 @@ def create_pages(ref_df, outdir):
 					else:
 						try:
 							refs_avail = str(metric_counts[metric][colname])
-							refs_avail = create_link(refs_avail, colname)
+							refs_avail = create_link(refs_avail, application + "#" + colname)
 						except KeyError as e:
 							refs_avail = "0"
 						data_values.append(refs_avail)

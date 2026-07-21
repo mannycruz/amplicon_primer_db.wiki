@@ -1,4 +1,4 @@
-#### Jump to section: [16S](16S)
+#### Jump to section: [16S](Skin#16S)
 
 # 16S
 
@@ -6,7 +6,7 @@
 
 |Metric|V3-V5|V5|
 |:-:|:-:|:-:|
-|Comparability|[1](V3-V5)|[1](V5)|
+|Comparability|[1](Skin#V3-V5)|[1](Skin#V5)|
 
 ## V3-V5
 

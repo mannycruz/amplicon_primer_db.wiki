@@ -1,4 +1,4 @@
-#### Jump to section: [16S](16S)
+#### Jump to section: [16S](Soil#16S)
 
 # 16S
 
@@ -6,7 +6,7 @@
 
 |Metric|V4|V4-V5|
 |:-:|:-:|:-:|
-|Comparability|[1](V4)|[1](V4-V5)|
+|Comparability|[1](Soil#V4)|[1](Soil#V4-V5)|
 
 ## V4
 
