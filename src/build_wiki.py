@@ -100,18 +100,16 @@ def create_home_page(ref_df, outdir):
 	# Heading
 	md.write("Welcome to the amplicon_primer_db wiki!\n\n")
 
-	# Summary table
-	md.write("## 16S Overview:\n\n")
-	# Automate this like i did in home link table i think
-	ref_df_16s = ref_df[ref_df["gene"] == "16S"]
-	summary_table = create_home_summary_table(ref_df_16s)
-	for row in summary_table:
-		md.write(row)
+	genes = ref_df["gene"].unique().tolist()
+	for gene in genes:
+		md.write("## " + gene + " Overview:\n\n")
+		gene_refs = ref_df[ref_df["gene"] == gene]
+		summary_table = create_home_summary_table(gene_refs)
+		for row in summary_table:
+			md.write(row)
+			md.write("\n")
+
 		md.write("\n")
-
-	md.write("\n")
-
-	#TODO: Make tables for 18S and ITS
 
 	md.write("## Amplicon Sequencing Strategies\n\n")
 	home_link_table = create_home_link_table(ref_df)
