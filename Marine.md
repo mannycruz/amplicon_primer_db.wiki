@@ -1,6 +1,6 @@
 # 16S
 
-## Overall metrics:
+## References available for each metric:
 
 |Metric|V3-V4|V4|V4-V5|
 |:-:|:-:|:-:|:-:|

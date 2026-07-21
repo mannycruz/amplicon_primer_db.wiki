@@ -129,7 +129,7 @@ def create_pages(ref_df, outdir):
 		for gene in genes:
 			md.write("# " + gene + "\n\n")
 
-			md.write("## Overall metrics:\n\n")
+			md.write("## References available for each metric:\n\n")
 
 			# Summarize how many metrics are available for each sequencing type
 			refs = ref_df[ref_df["application"] == application]
