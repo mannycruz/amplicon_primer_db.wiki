@@ -6,7 +6,7 @@ import os
 # GLOBAL --------
 
 REFERENCE_FILE = "src/references.tsv"
-OUTPUT_DIR = "testing/"
+OUTPUT_DIR = "./"
 
 # FUNCTIONS -----
 
@@ -66,16 +66,22 @@ def create_home_link_table(ref_df):
 	header_row = convert_to_table_row(colnames)
 	init_row = define_table_cols(colnames)
 	
-	applications_alphabetical = sorted(ref_df["application"].unique())
+	applications_alphabetical = sorted(ref_df["application"].unique().tolist())
 	data_values = []
+	data_row_final = ""
 	for application in applications_alphabetical:
 		data_values.append(application)
-		available_genes = sorted(ref_df[ref_df["application"] == application]["gene"].unique())
+		available_genes = sorted(ref_df[ref_df["application"] == application]["gene"].unique().tolist())
 		for gene in available_genes:
 			data_values.append("[" + gene + "]" + "(<" + application + "#" + gene + ">)")
 			data_values.append("|")
-	data_row = convert_to_table_row(data_values)
-	table_data = [header_row, init_row, data_row]
+		data_row = convert_to_table_row(data_values)
+		data_row = data_row + "\n"
+		data_row_final = data_row_final + data_row
+		data_values = []
+	
+	#data_row = convert_to_table_row(data_values)
+	table_data = [header_row, init_row, data_row_final]
 
 	return table_data
 

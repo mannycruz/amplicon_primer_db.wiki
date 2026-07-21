@@ -7,4 +7,12 @@ Welcome to the amplicon_primer_db wiki!
 ## Amplicon Sequencing Strategies
 |Application|16S|
 |:-:|:-:|
-|Freshwater|[16S](<Freshwater#16S>)|||Gut|[16S](<Gut#16S>)|||Marine|[16S](<Marine#16S>)|||Oral|[16S](<Oral#16S>)|||Plant|[16S](<Plant#16S>)|||Skin|[16S](<Skin#16S>)|||Soil|[16S](<Soil#16S>)|||Vaginal|[16S](<Vaginal#16S>)|||
+|Freshwater|[16S](<Freshwater#16S>)|||
+|Gut|[16S](<Gut#16S>)|||
+|Marine|[16S](<Marine#16S>)|||
+|Oral|[16S](<Oral#16S>)|||
+|Plant|[16S](<Plant#16S>)|||
+|Skin|[16S](<Skin#16S>)|||
+|Soil|[16S](<Soil#16S>)|||
+|Vaginal|[16S](<Vaginal#16S>)|||
+
