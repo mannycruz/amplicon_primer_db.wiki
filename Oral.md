@@ -1,0 +1,8 @@
+# 16S
+
+## Overall metrics:
+
+|Metric|V3-V5|V4-V5|
+|:-:|:-:|:-:|
+|Comparability|[1](V3-V5)|[1](V4-V5)|
+

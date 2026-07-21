@@ -34,6 +34,9 @@ def define_table_cols(values):
 	md_str = "".join(md_str)
 	return md_str
 
+def create_link(link_name, link_dest):
+	return "[" + link_name + "](" + link_dest + ")" 
+
 def create_home_summary_table(ref_df):
 	# Get unique primer regions and specific primers for column names
 	ref_df["primers_all"] = ref_df["primer_regions"] + " (" + ref_df["primer_short"] + ")"
@@ -96,7 +99,7 @@ def create_home_page(ref_df, outdir):
 	md.write("Welcome to the amplicon_primer_db wiki!\n\n")
 
 	# Summary table
-	md.write("## 16S Overview:\n")
+	md.write("## 16S Overview:\n\n")
 	# Automate this like i did in home link table i think
 	ref_df_16s = ref_df[ref_df["gene"] == "16S"]
 	summary_table = create_home_summary_table(ref_df_16s)
@@ -104,15 +107,72 @@ def create_home_page(ref_df, outdir):
 		md.write(row)
 		md.write("\n")
 
+	md.write("\n")
+
 	#TODO: Make tables for 18S and ITS
 
-	md.write("## Amplicon Sequencing Strategies\n")
+	md.write("## Amplicon Sequencing Strategies\n\n")
 	home_link_table = create_home_link_table(ref_df)
 	for row in home_link_table:
 		md.write(row)
 		md.write("\n")
 
 	md.close()
+
+def create_pages(ref_df, outdir):
+	applications = ref_df["application"].unique().tolist()
+	for application in applications:
+		# Get all genes available for application
+		md = open(os.path.join(outdir, application + ".md"), "w")
+
+		genes = ref_df[ref_df["application"] == application]["gene"].unique().tolist()
+		for gene in genes:
+			md.write("# " + gene + "\n\n")
+
+			md.write("## Overall metrics:\n\n")
+
+			# Summarize how many metrics are available for each sequencing type
+			refs = ref_df[ref_df["application"] == application]
+			metrics_avail = refs[["best_metrics","primer_regions"]]
+			metric_counts = metrics_avail.value_counts()
+
+			metrics_avail["forward_region"] = metrics_avail["primer_regions"].str[1:2]
+			metrics_avail["reverse_region"] = metrics_avail["primer_regions"].str[-1]
+			metrics_avail_sorted = metrics_avail.sort_values(by = ['forward_region', 'reverse_region'])
+
+			colnames = ['Metric']
+			colnames.extend(metrics_avail["primer_regions"].unique().tolist())
+
+			header_row = convert_to_table_row(colnames)
+			init_row = define_table_cols(colnames)
+
+			metrics_alphabetical = metrics_avail.sort_values(by = ['best_metrics'])["best_metrics"].unique().tolist()
+
+			data_values = []
+			data_row_final = ""
+			for metric in metrics_alphabetical:
+				for colname in colnames:
+					if colname == "Metric":
+						data_values.append(metric)
+					else:
+						try:
+							refs_avail = str(metric_counts[metric][colname])
+							refs_avail = create_link(refs_avail, colname)
+						except KeyError as e:
+							refs_avail = "0"
+						data_values.append(refs_avail)
+				data_row = convert_to_table_row(data_values)
+				data_row = data_row + "\n"
+				data_row_final = data_row_final + data_row
+				data_values = []
+			
+			table_data = [header_row, init_row, data_row_final]
+
+			for row in table_data:
+				md.write(row)
+				md.write("\n")
+	md.close()
+
 
 
 if __name__ == "__main__":
@@ -123,5 +183,6 @@ if __name__ == "__main__":
 	create_home_page(ref_df, OUTPUT_DIR)
 
 	# Create page for each application
+	create_pages(ref_df, OUTPUT_DIR)
 
 	# Create 16S, 18S, ITS landing pages
