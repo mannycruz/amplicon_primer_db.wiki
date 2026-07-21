@@ -79,7 +79,6 @@ def create_home_link_table(ref_df):
 		available_genes = sorted(ref_df[ref_df["application"] == application]["gene"].unique().tolist())
 		for gene in available_genes:
 			data_values.append("[" + gene + "]" + "(<" + application + "#" + gene + ">)")
-			data_values.append("|")
 		data_row = convert_to_table_row(data_values)
 		data_row = data_row + "\n"
 		data_row_final = data_row_final + data_row
