@@ -68,16 +68,16 @@ def create_home_link_table(ref_df):
 	
 	applications_alphabetical = sorted(ref_df["application"].unique())
 	data_values = []
-	for application in applications:
+	for application in applications_alphabetical:
 		data_values.append(application)
 		available_genes = sorted(ref_df[ref_df["application"] == application]["gene"].unique())
-		for gene in available genes:
-			data_values.append("[", gene, "]", "(<", application, "#", gene, ">)")
+		for gene in available_genes:
+			data_values.append("[" + gene + "]" + "(<" + application + "#" + gene + ">)")
 			data_values.append("|")
 	data_row = convert_to_table_row(data_values)
 	table_data = [header_row, init_row, data_row]
 
-	return link_table_data
+	return table_data
 
 
 def create_home_page(ref_df, outdir):
@@ -92,7 +92,7 @@ def create_home_page(ref_df, outdir):
 	# Summary table
 	md.write("## 16S Overview:\n")
 	# Automate this like i did in home link table i think
-	ref_df_16s = ref_df["gene" == "16S"]
+	ref_df_16s = ref_df[ref_df["gene"] == "16S"]
 	summary_table = create_home_summary_table(ref_df_16s)
 	for row in summary_table:
 		md.write(row)
@@ -100,7 +100,7 @@ def create_home_page(ref_df, outdir):
 
 	#TODO: Make tables for 18S and ITS
 
-	md.write("## Amplicon Sequencing Strategies")
+	md.write("## Amplicon Sequencing Strategies\n")
 	home_link_table = create_home_link_table(ref_df)
 	for row in home_link_table:
 		md.write(row)
