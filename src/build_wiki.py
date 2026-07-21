@@ -92,8 +92,6 @@ def create_home_link_table(ref_df):
 
 def create_home_page(ref_df, outdir):
 	# Get unique regions and create table
-	print(os.getcwd())
-	print(os.path.join(outdir, "Home.md"))
 	md = open(os.path.join(outdir, "Home.md"), "w")
 
 	# Heading
