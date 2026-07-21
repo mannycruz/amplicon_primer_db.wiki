@@ -216,6 +216,24 @@ def create_pages(ref_df, outdir):
 			
 	md.close()
 
+def create_ref_page(ref_df, OUTPUT_DIR):
+	md = open(os.path.join(OUTPUT_DIR, "References.md"), "w")
+
+	colnames = ref_df.columns.tolist()
+	col_row = convert_to_table_row(colnames)
+	init_row = define_table_cols(colnames)
+	data = ""
+	for index, row in ref_df.iterrows():
+		data_row = convert_to_table_row(row[colnames])
+		data_row = data_row + "\n"
+		data = data + data_row
+	
+	for row in [col_row, init_row, data]:
+		md.write(row)
+		md.write("\n")
+
+	md.close()
+
 def create_sidebar(ref_df, outdir):
 	md = open(os.path.join(outdir, "_Sidebar.md"), "w")
 	md.write("### Navigation\n")
@@ -225,6 +243,8 @@ def create_sidebar(ref_df, outdir):
 
 	for application in applications:
 		md.write("* [[" + application + "]]\n")
+
+	md.write("* [[References]]\n")
 
 	md.close()
 
@@ -237,6 +257,9 @@ if __name__ == "__main__":
 
 	# Create page for each application
 	create_pages(ref_df, OUTPUT_DIR)
+
+	# Organize references into table
+	create_ref_page(ref_df, OUTPUT_DIR)
 
 	# Create sidebar
 	create_sidebar(ref_df, OUTPUT_DIR)

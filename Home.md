@@ -6,11 +6,23 @@ Welcome to the amplicon_primer_db wiki!
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |Applications|Gut|Vaginal|Gut|Freshwater|Freshwater|Freshwater|Marine|Gut, Oral, Skin, Vaginal|Freshwater, Marine, Soil|Freshwater|Gut|Marine|Marine, Soil|Marine|Oral|Skin|Plant|
 
+## 18S Overview:
+
+|Region|V4-1 (528F-706R)|
+|:-:|:-:|
+|Applications|Freshwater|
+
+## ITS Overview:
+
+|Region|ITS2 (ITS3-F-ITS4-R)|
+|:-:|:-:|
+|Applications|Freshwater|
+
 ## Amplicon Sequencing Strategies
 
-|Application|16S|
-|:-:|:-:|
-|Freshwater|[16S](<Freshwater#16S>)|||
+|Application|16S|18S|ITS|
+|:-:|:-:|:-:|:-:|
+|Freshwater|[16S](<Freshwater#16S>)|||[18S](<Freshwater#18S>)|||[ITS](<Freshwater#ITS>)|||
 |Gut|[16S](<Gut#16S>)|||
 |Marine|[16S](<Marine#16S>)|||
 |Oral|[16S](<Oral#16S>)|||

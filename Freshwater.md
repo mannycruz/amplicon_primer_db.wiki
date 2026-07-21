@@ -1,4 +1,4 @@
-#### Jump to section: [16S](16S)
+#### Jump to section: [16S](16S), [18S](18S), [ITS](ITS)
 
 # 16S
 
@@ -24,4 +24,32 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |Comparability|The Earth Microbiome Project|[10.1038](https://doi.org/10.1038/nature24621)|515F-806R|GTGYCAGCMGCCGCGGTAA-GGACTACNVGGGTWTCTAAT|HiSeq TruSeq v2.5 PE and MiSeq 2x300bp|1.0|Meta-analysis, ex-vivo|
 |Specificity, Coverage|Bacterial diversity in eutrophic lake|[10.1016](https://doi.org/10.1016/j.scitotenv.2017.09.228)|520F-802R|AYTGGGYDTAAAGNG-TACNVGGGTATCTAATCC|Ion Torrent|1.5|In-silico with ex-vivo validation|
+
+# 18S
+
+## Number of references available for each metric:
+
+|Metric|V4-1|
+|:-:|:-:|
+|Sensitivity|[1](V4-1)|
+
+## V4-1
+
+|Metric|Description|Reference|Primers|Sequences|Sequencing Info|Tier|Tier Note|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|Sensitivity|Microbial diversity in freshwater lakes|[10.1093](https://doi.org/10.1093/femsec/fiag009)|528F-706R|GCGGTAATTCCAGCTCCAA-AATCCRAGAATTTCACCTCT|MiSeq 2x250bp|1.0|Ex-vivo|
+
+# ITS
+
+## Number of references available for each metric:
+
+|Metric|ITS2|
+|:-:|:-:|
+|Sensitivity, Specificity|[1](ITS2)|
+
+## ITS2
+
+|Metric|Description|Reference|Primers|Sequences|Sequencing Info|Tier|Tier Note|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|Sensitivity, Specificity|Microbial diversity in freshwater lakes|[10.1093](https://doi.org/10.1093/femsec/fiag009)|ITS3-F-ITS4-R|GCATCGATGAAGAACGCAGC-TCCTCCGCTTATTGATATGC|MiSeq 2x250bp|1.0|Ex-vivo|
 
