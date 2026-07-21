@@ -1,6 +1,6 @@
 # 16S
 
-## References available for each metric:
+## Number of references available for each metric:
 
 |Metric|V3-V4|V4|V4-V5|
 |:-:|:-:|:-:|:-:|
