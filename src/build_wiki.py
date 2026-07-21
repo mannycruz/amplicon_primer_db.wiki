@@ -131,7 +131,7 @@ def create_pages(ref_df, outdir):
 
 		available_sections = [create_link(x, y) for x,y in zip(genes,genes)]
 		available_sections_str = ", ".join(available_sections)
-		md.write("Jump to section:" + available_sections_str + "\n\n")
+		md.write("#### Jump to section: " + available_sections_str + "\n\n")
 
 		for gene in genes:
 			md.write("# " + gene + "\n\n")
