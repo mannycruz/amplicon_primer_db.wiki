@@ -128,6 +128,11 @@ def create_pages(ref_df, outdir):
 		md = open(os.path.join(outdir, application + ".md"), "w")
 
 		genes = ref_df[ref_df["application"] == application]["gene"].unique().tolist()
+
+		available_sections = [create_link(x, y) for x,y in zip(genes,genes)]
+		available_sections_str = ", ".join(available_sections)
+		md.write("Jump to section:" + available_sections_str + "\n\n")
+
 		for gene in genes:
 			md.write("# " + gene + "\n\n")
 
@@ -213,6 +218,18 @@ def create_pages(ref_df, outdir):
 			
 	md.close()
 
+def create_sidebar(ref_df, outdir):
+	md = open(os.path.join(outdir, "_Sidebar.md"), "w")
+	md.write("### Navigation\n")
+	md.write("* [[Home]]\n")
+
+	applications = sorted(set(ref_df["application"]))
+
+	for application in applications:
+		md.write("* [[" + application + "]]\n")
+
+	md.close()
+
 if __name__ == "__main__":
 	# Read in the references file
 	ref_df = load_references(REFERENCE_FILE)
@@ -223,4 +240,6 @@ if __name__ == "__main__":
 	# Create page for each application
 	create_pages(ref_df, OUTPUT_DIR)
 
-	# Create 16S, 18S, ITS landing pages
+	# Create sidebar
+	create_sidebar(ref_df, OUTPUT_DIR)
+
