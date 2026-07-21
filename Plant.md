@@ -6,3 +6,9 @@
 |:-:|:-:|
 |Comparability|[1](V5-V6)|
 
+## V5-V6
+
+|Metric|Description|Reference|Primers|Sequences|Sequencing Info|Tier|Tier Note|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|Comparability|Database coverage|[10.1128](https://doi.org/10.1128/spectrum.00563-23)|U789F-1064R|TAGATACCCNSGTAGTCC-CGACRRCCATGCANCACCT|2x150bp (Simulated Illumina reads)|2.0|In-silico|
+

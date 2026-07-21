@@ -22,7 +22,7 @@ def validate_references(ref_df):
 def convert_to_table_row(values):
 	md_str = ["|"]
 	for value in values:
-		md_str.append(value)
+		md_str.append(str(value))
 		md_str.append("|")
 	md_str = "".join(md_str)
 	return md_str
@@ -35,7 +35,7 @@ def define_table_cols(values):
 	return md_str
 
 def create_link(link_name, link_dest):
-	return "[" + link_name + "](" + link_dest + ")" 
+	return "[" + str(link_name) + "](" + str(link_dest) + ")" 
 
 def create_home_summary_table(ref_df):
 	# Get unique primer regions and specific primers for column names
@@ -132,8 +132,8 @@ def create_pages(ref_df, outdir):
 			md.write("## Number of references available for each metric:\n\n")
 
 			# Summarize how many metrics are available for each sequencing type
-			refs = ref_df[ref_df["application"] == application]
-			metrics_avail = refs[["best_metrics","primer_regions"]]
+			gene_refs = ref_df[(ref_df["application"] == application) & (ref_df["gene"] == gene)]
+			metrics_avail = gene_refs[["best_metrics","primer_regions"]]
 			metric_counts = metrics_avail.value_counts()
 
 			metrics_avail["forward_region"] = metrics_avail["primer_regions"].str[1:2]
@@ -141,7 +141,7 @@ def create_pages(ref_df, outdir):
 			metrics_avail_sorted = metrics_avail.sort_values(by = ['forward_region', 'reverse_region'])
 
 			colnames = ['Metric']
-			colnames.extend(metrics_avail["primer_regions"].unique().tolist())
+			colnames.extend(metrics_avail_sorted["primer_regions"].unique().tolist())
 
 			header_row = convert_to_table_row(colnames)
 			init_row = define_table_cols(colnames)
@@ -171,9 +171,45 @@ def create_pages(ref_df, outdir):
 			for row in table_data:
 				md.write(row)
 				md.write("\n")
+
+			# Create section for each primer combo
+			for colname in colnames:
+				if colname == "Metric":
+					continue
+				md.write("## " + colname + "\n\n")
+
+				gene_refs["doi_link"] = [create_link(x,y) for x,y in zip(gene_refs["doi"], gene_refs["link"])]
+
+				table_values = {
+					"Metric": "best_metrics",
+					"Description": "metric_description",
+					"Reference": "doi_link",
+					"Primers": "primer_short",
+					"Sequences": "primer_long",
+					"Sequencing Info": "sequencing_info",
+					"Tier": "tier",
+					"Tier Note": "tier_reason"
+				}
+
+				header_row = convert_to_table_row(table_values.keys())
+				init_row = define_table_cols(table_values.keys())
+
+				table_rows = [header_row, init_row]
+
+				for metric in metrics_alphabetical:
+					metric_refs = gene_refs[gene_refs["best_metrics"] == metric]
+					for index, ref in metric_refs.iterrows():
+						row_values = ref[table_values.values()]
+						row_data = convert_to_table_row(row_values)
+						table_rows.append(row_data)
+
+				for row in table_rows:
+					md.write(row)
+					md.write("\n")
+
+				md.write("\n")
+			
 	md.close()
-
-
 
 if __name__ == "__main__":
 	# Read in the references file
