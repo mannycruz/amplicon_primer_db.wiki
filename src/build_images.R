@@ -49,12 +49,11 @@ create_overview_plot <- function(ref_df, g) {
 	p <- ggplot(ref_df, aes(x = primer_regions, y = n_references, fill = application)) +
 		geom_bar(stat = "identity", position = "stack") +
 		theme_minimal() +
-		theme(legend.position = "bottom", panel.grid = element_blank()) +
+		theme(legend.position = "right", panel.grid = element_blank()) +
 		xlab(paste(g, "Regions")) +
 		ylab("References") +
 		labs(fill = "Application") +
-		scale_fill_manual(values = application_colors) +
-		guides(fill = guide_legend(nrow = 1))
+		scale_fill_manual(values = application_colors)
 
 	ggsave(filename = paste0("src/images/", g,"_overview.png"), plot = p, width = 1.5, height = .5, units = "in", scale = 5.5)
 }
