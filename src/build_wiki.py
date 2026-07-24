@@ -100,6 +100,7 @@ def create_home_page(ref_df, outdir):
 	genes = ref_df["gene"].unique().tolist()
 	for gene in genes:
 		md.write("## " + gene + " Overview:\n\n")
+		md.write(f'![{gene}_overview_png](src/images/{gene}_overview.png)\n')
 		gene_refs = ref_df[ref_df["gene"] == gene]
 		summary_table = create_home_summary_table(gene_refs)
 		for row in summary_table:
