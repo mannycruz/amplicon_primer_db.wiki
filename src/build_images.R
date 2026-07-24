@@ -49,7 +49,7 @@ create_overview_plot <- function(ref_df, g) {
 	p <- ggplot(ref_df, aes(x = primer_regions, y = n_references, fill = application)) +
 		geom_bar(stat = "identity", position = "stack") +
 		theme_minimal() +
-		#theme(axis.text.x = element_text(angle = 45, hjust = 1)) +
+		theme(legend.position = "left", panel.grid = element_blank()) +
 		xlab(paste(g, "Regions")) +
 		ylab("References") +
 		labs(fill = "Application") +
