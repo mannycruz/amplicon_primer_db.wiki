@@ -55,13 +55,13 @@ create_overview_plot <- function(ref_df, g) {
 		labs(fill = "Application") +
 		scale_fill_manual(values = application_colors)
 
-	ggsave(filename = paste0("images/", g,"_overview.png"), plot = p, width = 2.5, height = 1, units = "in", scale = 3)
+	ggsave(filename = paste0("src/images/", g,"_overview.png"), plot = p, width = 1.5, height = .5, units = "in", scale = 5.5)
 }
 
 
 # MAIN ----------------------------------------
 
-ref_path <- "./references.tsv"
+ref_path <- "./src/references.tsv"
 
 references <- read_tsv(ref_path)
 genes_available <- unique(references$gene)
