@@ -8,9 +8,9 @@ format_references <- function(ref_df, g) {
 	ref_df <- filter(ref_df, gene == g)
 	if (g == "16S") {
 		# Order by V regions and associated numbers
-		ref_df$fwd_region <- lapply(ref_df$primer_regions, function(x) substr(x, 2, 2))
-		ref_df$rev_region <- lapply(ref_df$primer_regions, function(x) substr(x, nchar(x), nchar(x)))
-
+		ref_df$fwd_region <- sapply(ref_df$primer_regions, function(x) substr(x, 2, 2))
+		ref_df$rev_region <- sapply(ref_df$primer_regions, function(x) substr(x, nchar(x), nchar(x)))
+		#print(ref_df %>% arrange(fwd_region, rev_region) %>% select(fwd_region, rev_region, primer_regions) %>% unique)
 		ref_df <- ref_df %>% 
 			arrange(fwd_region, rev_region) %>%
 			mutate(primer_regions = factor(.$primer_regions, levels = unique(.$primer_regions)))
